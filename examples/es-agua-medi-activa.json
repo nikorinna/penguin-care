@@ -1,0 +1,20 @@
+{
+  "language": "es",
+  "activities": [
+    {
+      "id": "agua",
+      "label": "Agua",
+      "description": "Hidratación"
+    },
+    {
+      "id": "medi",
+      "label": "Medi",
+      "description": "Medicación"
+    },
+    {
+      "id": "activa",
+      "label": "Activa",
+      "description": "Actividad física"
+    }
+  ]
+}

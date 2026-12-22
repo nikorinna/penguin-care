@@ -1,0 +1,26 @@
+{
+ "harness": "2.0",
+ "platform": "android",
+ "name": "Penguin Care Demo",
+ "prompt": "[Not included in the public edition]",
+ "look": {
+  "level": 4,
+  "style": "Penguin Care pixel",
+  "manner": true,
+  "move": "symbol",
+  "idea": "How many are left today",
+  "hero": "2 of 3",
+  "palette": "lavender and pink, violet scarf, navy penguin",
+  "type": "default, bold number",
+  "archetype": "tiles"
+ },
+ "hosts": [],
+ "connector": null,
+ "updates": [
+  {
+   "kind": "clock",
+   "origin": "inferred",
+   "every": 1440
+  }
+ ]
+}

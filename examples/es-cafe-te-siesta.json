@@ -1,0 +1,20 @@
+{
+  "language": "es",
+  "activities": [
+    {
+      "id": "cafe",
+      "label": "Café",
+      "description": "Café de la mañana"
+    },
+    {
+      "id": "te",
+      "label": "Té",
+      "description": "Té de la tarde"
+    },
+    {
+      "id": "siesta",
+      "label": "Siesta",
+      "description": "Siesta corta"
+    }
+  ]
+}

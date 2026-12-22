@@ -1,0 +1,20 @@
+{
+  "language": "en",
+  "activities": [
+    {
+      "id": "draw",
+      "label": "Draw",
+      "description": "Drawing"
+    },
+    {
+      "id": "paint",
+      "label": "Paint",
+      "description": "Painting"
+    },
+    {
+      "id": "craft",
+      "label": "Craft",
+      "description": "Crafts"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+ "language": "en",
+ "activities": [
+  {
+   "id": "water",
+   "label": "Water",
+   "description": "Water"
+  },
+  {
+   "id": "meds",
+   "label": "Meds",
+   "description": "Meds"
+  },
+  {
+   "id": "move",
+   "label": "Move",
+   "description": "Move"
+  }
+ ]
+}

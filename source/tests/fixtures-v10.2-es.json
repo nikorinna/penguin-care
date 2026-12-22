@@ -1,0 +1,20 @@
+{
+ "language": "es",
+ "activities": [
+  {
+   "id": "agua",
+   "label": "Agua",
+   "description": "Agua"
+  },
+  {
+   "id": "te",
+   "label": "Té",
+   "description": "Té"
+  },
+  {
+   "id": "sol",
+   "label": "Sol",
+   "description": "Sol"
+  }
+ ]
+}

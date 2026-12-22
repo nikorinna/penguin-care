@@ -1,0 +1,20 @@
+{
+  "language": "en",
+  "activities": [
+    {
+      "id": "walk",
+      "label": "Walk",
+      "description": "Walk outside"
+    },
+    {
+      "id": "yoga",
+      "label": "Yoga",
+      "description": "Yoga"
+    },
+    {
+      "id": "sleep",
+      "label": "Sleep",
+      "description": "Bed on time"
+    }
+  ]
+}

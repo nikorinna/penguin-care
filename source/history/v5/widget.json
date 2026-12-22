@@ -1,0 +1,26 @@
+{
+ "harness": "2.0",
+ "platform": "android",
+ "name": "Pingu Care",
+ "prompt": "[Not included in the public edition]",
+ "look": {
+  "level": 4,
+  "style": "Pingu Care pixel",
+  "manner": true,
+  "move": "symbol",
+  "idea": "Cuántos quedan hoy",
+  "hero": "2 de 3",
+  "palette": "lavanda y rosa, bufanda violeta, pingüino azul marino",
+  "type": "default, número en negrita",
+  "archetype": "tiles"
+ },
+ "hosts": [],
+ "connector": null,
+ "updates": [
+  {
+   "kind": "clock",
+   "origin": "inferred",
+   "every": 1440
+  }
+ ]
+}
