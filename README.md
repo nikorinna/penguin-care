@@ -79,6 +79,6 @@ Penguin Care requires the Claude Android app and an eligible paid subscription w
 
 ## Release and licensing
 
-**v10.3 RC1** is a customizable release candidate. The v10.3 midnight rollover still needs real-device validation, and installation from another Claude account has not been tested. The phone evidence in `screenshots/device-test/` is from v10.2 (see [testing details](TESTING.md)).
+**v10.3 RC1** is a customizable release candidate. Its midnight rollover was confirmed on one Android phone with the Read, Study and Write configuration; other phones and installation from another Claude account have not been tested. The phone pictures in `screenshots/device-test/` is from v10.2 (see [testing details](TESTING.md)).
 
 Code: MIT. Original artwork: CC BY-NC 4.0, to the extent rights can be granted. Reference artwork created with AI assistance. See [licensing details](LICENSING.md) and [LICENSE](LICENSE).

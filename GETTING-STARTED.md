@@ -230,5 +230,5 @@ Avoid signing out, reinstalling or clearing app data to troubleshoot, as these a
 | Needs your own account or phone | |
 |---|---|
 | Repeating creation and installation on another user’s account | Creation and installation succeeded on an Android phone using a fresh conversation in the same account; another account has not been tested |
-| Midnight rollover on a real phone | Verified for stable v10.2 on one Android phone (TESTING.md § 4). For v10.3 RC1 a separate test widget is being checked on a real phone; not repeated for every configuration |
+| Midnight rollover on a real phone | Verified for stable v10.2 on one Android phone (TESTING.md § 4). Also confirmed for v10.3 RC1 on one Android phone with Read, Study and Write; not repeated for every configuration or size |
 | Text rendering with your phone's own font and text size | The checks use Roboto at the standard text size; a much larger system text size can shrink labels to 11 sp |
