@@ -6,7 +6,7 @@ A cozy, customizable pixel-art companion built with Claude's integrated Android 
 
 **[Get the source kit](downloads/penguin-care-user-kit.zip) · [Installation and customization guide](GETTING-STARTED.md)**
 
-Part of the **Little Creatures** collection. Runs in the Claude Android app's widget runtime. English and Spanish interfaces.
+Designed and built by **Nicole Venegas**. Part of the **Little Creatures** collection. Runs in the Claude Android app's widget runtime. English and Spanish interfaces.
 
 ## What you need to try it
 
@@ -20,7 +20,7 @@ This edition is Android-only; it has not been ported or tested on iOS. The sourc
 
 ## Why I built Penguin Care
 
-On busy days, small but important routines can be easy to overlook. Penguin Care grew from a simple question: could tracking daily medication feel more intuitive, visible and rewarding?
+On busy days, small but important routines can be easy to overlook. Penguin Care grew from a simple question: could small daily routines feel more intuitive, visible and rewarding?
 
 I designed a small home screen companion that makes progress visible at a glance. The idea evolved into a customizable habit tracker for any three meaningful daily activities, from self-care to study and creative work.
 
@@ -79,6 +79,6 @@ Penguin Care requires the Claude Android app and an eligible paid subscription w
 
 ## Release and licensing
 
-**v10.3 RC1** is a customizable release candidate. Public release is pending final review. The v10.3 midnight rollover still needs real-device validation, and installation from another Claude account has not been tested. The phone evidence in `screenshots/device-test/` is from v10.2 (see [testing details](TESTING.md)).
+**v10.3 RC1** is a customizable release candidate. The v10.3 midnight rollover still needs real-device validation, and installation from another Claude account has not been tested. The phone evidence in `screenshots/device-test/` is from v10.2 (see [testing details](TESTING.md)).
 
 Code: MIT. Original artwork: CC BY-NC 4.0, to the extent rights can be granted. Reference artwork created with AI assistance. See [licensing details](LICENSING.md) and [LICENSE](LICENSE).

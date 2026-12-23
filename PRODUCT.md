@@ -6,7 +6,7 @@ Penguin Care is a customizable, gamified Android home screen widget for three da
 
 ## Problem statement
 
-The product originated from a common challenge: on busy days, small but important routines, such as taking medication, can be easy to overlook. People benefit from knowing what is done and what remains at a glance, without opening a separate app. The design goals are:
+The product originated from a common challenge: on busy days, small but important routines, such as drinking water or taking a moment to move, can be easy to overlook. People benefit from knowing what is done and what remains at a glance, without opening a separate app. The design goals are:
 
 1. to see at a glance, without opening anything, which of three daily items are done today;
 2. to record each one with a single tap, in any order, and undo a mistaken tap;

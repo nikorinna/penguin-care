@@ -7,7 +7,7 @@ Launch materials for **Penguin Care v10.3 RC1**, the customizable edition, made 
 ## What changed from the v10.2 kit
 
 - **Customization:** a new gallery image, `gallery/customization.png`, and a new Instagram post, `instagram/post-customize-1080x1350.png`, show the same widget with other daily activities: Read · Study · Write, Draw · Paint · Craft, Walk · Yoga · Sleep (English interface) and Café · Té · Siesta (Spanish interface). They are real renders of the example configurations, at the same fictional day.
-- **Messaging:** a customizable, gamified habit tracker for any three daily activities, with its origin as a medication tracker. The feature line reads "Any three daily habits".
+- **Messaging:** a customizable, gamified habit tracker for any three daily activities. The feature line reads "Any three daily habits".
 - **Renders:** every widget picture is a new render of v10.3 RC1. In English the activities, words and layout are those of the v10.2 English demo, which v10.3 replaces with `LANGUAGE = "en"`; the separate demo build (`demo-source/` in the v10.2 kit) is no longer needed.
 - **Unchanged:** artwork, layouts, typography, branding, the optimized export pipeline and the fictional data.
 

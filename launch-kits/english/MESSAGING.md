@@ -28,7 +28,7 @@ Each demonstration item covers a different part of everyday self-care: drinking 
 
 ## Origin
 
-On busy days, small but important routines can be easy to overlook. I created Penguin Care to make recording daily medication more intuitive and enjoyable. The idea evolved into a customizable tracker for any three daily activities that matter to you.
+On busy days, small but important routines can be easy to overlook. I created Penguin Care to make small daily routines more intuitive and enjoyable. The idea evolved into a customizable tracker for any three daily activities that matter to you.
 
 ## Platform requirements
 
@@ -51,7 +51,7 @@ Include the requirement near every call to action. People need Android 12 or lat
 >
 > It's a pixel-art home screen widget for three daily habits of your choice. Each one you tick moves a little penguin through its day, from sleeping to fishing to its catch of the day. Finish all three and the igloo lights up.
 >
-> It grew from a simple idea: make recording daily medication more intuitive and enjoyable on busy days. Now the three activities are yours to choose: Water, Meds and Move, or Read, Study and Write, or anything else you do every day. First in the Little Creatures collection.
+> It grew from a simple idea: make small daily routines more intuitive and enjoyable on busy days. Now the three activities are yours to choose: Water, Meds and Move, or Read, Study and Write, or anything else you do every day. First in the Little Creatures collection.
 >
 > Requires the Claude Android app and an eligible paid subscription with custom widget access.
 
