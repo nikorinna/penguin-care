@@ -2,6 +2,12 @@
 
 Only versions that can be verified from the local snapshots in `source/history/`, or from the live widget, are described. Dates are development record dates. Version numbers are the working labels used during development, not runtime identifiers.
 
+## Platform requirements and future direction · 2026-12-22
+README.md gains a "What you need to try it" section, and GETTING-STARTED.md, both kit READMEs and MESSAGING.md now state plainly that Penguin Care is made and runs inside the Claude app (Android 12 or later, the latest Claude app, a Claude account with access to home screen widgets) and is not a standalone app: "Currently available for Android through Claude's custom home screen widget feature. Requires an eligible paid Claude subscription. Not currently available for iOS." FUTURE-DIRECTION.md records the idea of standalone Little Creatures widgets, not started. The widget is unchanged.
+
+## Launch kits: GitHub images and galleries from vector renders · 2026-12-22
+The GitHub README banner, the social preview and the four widget galleries (sizes, dark mode, daily states, customization) in both kits are now drawn from the widget runtime's own vector output (`promo/svg/`), rasterized once at their final size, instead of resizing the checker's PNG tiles. Resizing anti-aliased pixel art by a non-whole factor made some face pixels sharp and their neighbours soft. Where the penguin is shown, each face pixel is now a whole number of screen pixels on an aligned grid. The widget code, its behaviour and the artwork are unchanged (`source/widget/widget.js` byte-identical); the LinkedIn, Instagram, mockup and video assets of the kits are unchanged.
+
 ## v10.3 RC1: customizable edition, release candidate 1 · 2026-12-22
 Presented in `source/widget/`; built from stable v10.2 by `tools/build_customizable.py`, byte for byte. Release candidate; full real-device rollover validation is pending. The version number is new because customization is a new feature.
 - **One configuration block** at the top of `widget.js`: `LANGUAGE` (`"es"` or `"en"`) and three `ACTIVITIES`, each with a persistent `id`, a visible `label` and a screen-reader `description`. The widget refuses to load, with a message beginning "Penguin Care CONFIGURATION", if there are not exactly three activities, an id repeats or is not 1–24 lower-case letters, digits, `-` or `_`, a label or description is empty, or the language is unknown.

@@ -12,7 +12,7 @@ Penguin Care records what you tick. It does not remind you, and it is not medica
 
 ## Quick start
 
-1. [Download the user kit](downloads/penguin-care-user-kit.zip) and extract it.
+1. Check the requirements below, then [get the user kit](downloads/penguin-care-user-kit.zip) and extract its source files.
 2. In a new Claude conversation on your Android phone, attach `widget.js` and `widget.json`.
 3. Copy the prompt in the kit's `START-HERE.md`. Choose your language and three short activity labels.
 4. Once the widget card is created, tap **Add to home screen**.
@@ -24,13 +24,16 @@ No programming or artwork recreation is required. The detailed options below are
 | You need | Why |
 |---|---|
 | An Android phone with **Android 12 or later** | Home screen widgets made in Claude need it |
-| The **Claude app** for Android, up to date, signed in | Claude makes the widget, and the app runs it on your home screen |
-| A Claude plan that includes **Home screen widgets** | Access depends on the Claude account and availability of the widget feature |
+| The **Claude app** for Android, up to date, signed in to a Claude account | Claude makes the widget, and the app runs it on your home screen |
+| **Android System WebView 140 or later** | Required by Claude's custom home screen widgets |
+| An eligible paid Claude plan that includes **Home screen widgets** | Currently in beta on Pro, Max and Ultra; a free account is not enough |
 | The two files in [`source/widget/`](source/widget/): `widget.js` and `widget.json` | The whole widget: artwork, behaviour and your configuration |
 
 For source-level testing in scenario 3, a computer with **Node.js 22** (and Python 3 with Pillow, numpy and scipy if you want to run every check).
 
-Penguin Care cannot be installed without the Claude app: there is no APK and no other launcher support. An iPhone version does not exist.
+Penguin Care is not a standalone Android app. It cannot run without the Claude app and an eligible Claude account: there is no APK, no Google Play listing and no iOS edition.
+
+> Currently available for Android through Claude's custom home screen widget feature. Requires an eligible paid Claude subscription. Not currently available for iOS.
 
 ---
 
@@ -122,7 +125,7 @@ Everything outside the configuration block (artwork, colours, layout, records, s
 - **From the home screen:** touch and hold an empty spot, tap **Widgets**, find **Claude**, and drag the widget onto the home screen.
 - **Size:** touch and hold the widget, then drag its handles. Small, Wide, Tall and Large layouts are all designed: Wide shows the igloo when there is room, Tall and Large add the streak and the 15-day history.
 
-If the card has no **Add to home screen**, check that the phone runs Android 12 or later and that the Claude app is up to date, and that your plan includes Home screen widgets.
+If the card has no **Add to home screen**, check Android 12 or later, Android System WebView 140 or later, the latest Claude app and an eligible paid plan with custom home screen widgets.
 
 ---
 
@@ -195,7 +198,7 @@ Longer words such as "Stretch", "Journal", "Breathe", "Vitamins", "Actívate", "
 | Claude says the widget "fails" a check | Read the line it quotes: a label that is cut, or a configuration error such as a repeated id. The widget explains configuration errors in a message beginning "Penguin Care CONFIGURATION". |
 | The widget did not change at midnight | Wait a few minutes or tap it. Battery Saver delays updates. The widget can stop updating if the Claude app has not been opened online for about 7 days: open it once. |
 | No igloo in a Wide widget | By design. The Wide igloo is left out when the widget is narrower than 300 dp, when it would be smaller than 40 dp (about 300–325 dp wide), and always in the short one-row Wide widget (under 160 dp high). It shrinks before the labels do. At the usual Wide size it shows at full size. Make the widget a little wider to bring it back. Details: DESIGN.md § 5.1. |
-| The card has no "Add to home screen" | Android 12 or later, the newest Claude app and a plan with Home screen widgets are needed. |
+| The card has no "Add to home screen" | Android 12 or later, Android System WebView 140 or later, the latest Claude app and an eligible paid plan with Home screen widgets are needed. |
 | Records disappeared | Removing the widget, signing out, reinstalling or clearing the Claude app's data can erase them. There is no backup or export. |
 
 Avoid signing out, reinstalling or clearing app data to troubleshoot, as these actions can erase widget records.

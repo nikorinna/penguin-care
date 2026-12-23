@@ -31,6 +31,12 @@ def tile(state, name, px_per_dp):
     k = w / im.width
     if k > 1 and abs(k - round(k)) < 1e-9: return im.resize((w, h), Image.NEAREST)
     return im.resize((w, h), Image.BOX)   # area averaging: exact for 1/2 and 1/3, no ringing at other factors
+import vector_tiles
+FD = vector_tiles.face_density   # FD('large', 2): density at which one face pixel of that layout = 2 screen pixels
+def vtile(state, name, d):
+    """GitHub banner, social preview and galleries: one render from the widget's own vector output (promo/svg) at d px/dp,
+    never resized afterwards, with the sprite grid on pixel boundaries (see vector_tiles.py)."""
+    return vector_tiles.render(f'{LANG}/{state}', name, d)
 def sprite(name, k): im = Image.open(SPR + name + '-final-96-plus-face-192.png'); return im.resize((im.width * k, im.height * k), Image.NEAREST)
 def canvas(w, h, seed=3, dark=False):
     im = Image.new('RGBA', (w, h), (NIGHT if dark else BG) + (255,)); d = ImageDraw.Draw(im); r = random.Random(seed)
@@ -75,14 +81,14 @@ def poses_row(c, x, y, k=1, step=170):
 c = canvas(1600, 680)
 text(c, (90, 130), NAME, font('Bold', 104)); text(c, (94, 268), TAG1, font('Medium', 34), SOFT); text(c, (94, 316), TAG2, font('Medium', 34), SOFT)
 text(c, (94, 384), 'A pixel-art Android widget for the Claude app', font('Regular', 24), DEEP)
-poses_row(c, 94, 440); w = tile('s2', 'large', 1.4); place(c, w, (1600 - w.width - 90, (680 - w.height) // 2 - 14))
+poses_row(c, 94, 440); w = vtile('s2', 'large', FD('large', 1)); place(c, w, (1600 - w.width - 90, (680 - w.height) // 2 - 14))
 signature(c, 1600 - 90, 680 - 22, 'r', size=18); save(c, 'github/readme-banner-1600x680.png')
 
 c = canvas(1280, 640, seed=7)
 text(c, (80, 64), NAME, font('Bold', 84)); text(c, (84, 182), 'A cozy little companion for', font('Medium', 30), SOFT)
 text(c, (84, 222), 'your daily self-care routine', font('Medium', 30), SOFT)
 text(c, (84, 280), FEAT, font('Regular', 23), DEEP)
-w = tile('s3', 'wide', 1.12); place(c, w, (80, 640 - w.height - 70))
+w = vtile('s3', 'wide', FD('wide', 1)); place(c, w, (80, 640 - w.height - 44))
 sp = sprite('pose2-fishing', 2); place(c, sp, (1280 - sp.width - 40, (640 - sp.height) // 2 - 10), shadow=False)
 signature(c, 1280 - 60, 640 - 50, 'r', size=18); save(c, 'github/social-preview-1280x640.png')
 
@@ -105,7 +111,8 @@ signature(c, 1584 - 60, 60, 'r', size=18); save(c, 'linkedin/banner-1584x396.png
 
 # ---------- Galleries ----------
 M, G = 80, 56
-sm, wd, tl, lg = tile('s2', 'small', 2), tile('s2', 'wide', 2), tile('s2', 'tall', 2), tile('s2', 'large', 2)
+D = FD('large', 2)   # one density for the four formats, so they compare; Large's face pixel = 2 px
+sm, wd, tl, lg = vtile('s2', 'small', D), vtile('s2', 'wide', D), vtile('s2', 'tall', D), vtile('s2', 'large', D)
 W = M * 2 + sm.width + G + wd.width; H = 170 + sm.height + 90 + G + lg.height + 150
 c = canvas(W, H, seed=11); header(c, M, 60, 'Four sizes', 'Same fictional day in every size: 2 of 3 done, 12-day streak')
 y = 170
@@ -114,14 +121,14 @@ y += sm.height + 90 + G
 for im, nm, x in [(tl, 'Tall', M), (lg, 'Large', M + sm.width + G)]: place(c, im, (x, y)); text(c, (x + im.width // 2, y + im.height + 24), nm, font('Medium', 26), SOFT, 'ma')
 signature(c, M, H - 44); save(c, 'gallery/sizes.png')
 
-a, b = tile('s3', 'small-dark', 2), tile('s3', 'large-dark', 2); W = M * 2 + a.width + G + b.width; H = 170 + b.height + 150
+a, b = vtile('s3', 'small-dark', D), vtile('s3', 'large-dark', D); W = M * 2 + a.width + G + b.width; H = 170 + b.height + 150
 c = canvas(W, H, seed=5, dark=True); header(c, M, 60, 'Dark mode', 'Follows the phone\u2019s theme', dark=True)
 for im, nm, x in [(a, 'Small', M), (b, 'Large', M + a.width + G)]:
     place(c, im, (x, 170 + b.height - im.height)); text(c, (x + im.width // 2, 170 + b.height + 24), nm, font('Medium', 26), (215, 184, 232), 'ma')
 signature(c, M, H - 44, dark=True); save(c, 'gallery/dark-mode.png')
 
 caps = [('Sleeping', '0 of 3'), ('Ready to fish', '1 of 3'), ('Fishing', '2 of 3'), ('Catch of the day!', '3 of 3')]
-ts = [tile(f's{n}', 'large', 1.24) for n in range(4)]; W = M * 2 + sum(t.width for t in ts) + 40 * 3; H = 190 + ts[0].height + 190
+ts = [vtile(f's{n}', 'large', FD('large', 1)) for n in range(4)]; W = M * 2 + sum(t.width for t in ts) + 40 * 3; H = 190 + ts[0].height + 190
 c = canvas(W, H, seed=9); header(c, M, 60, 'The penguin follows your day', '')
 text(c, (M, 132), 'Each check moves the scene forward; the igloo lights up when all three are done', font('Medium', 26), SOFT)
 x = M
@@ -276,7 +283,8 @@ def example(name, px_per_dp):
     im = Image.open(os.path.join(ROOT, 'promo', 'tiles', 'examples', name, 's2-wide.png')); f = SCALE['wide'] * px_per_dp
     w, h = round(im.width * f), round(im.height * f)
     return im.copy() if (w, h) == im.size else im.resize((w, h), Image.BOX)
-ts = [example(n, 2) for n, _, _ in EX]; tw0, th0 = ts[0].size
+def vexample(name, d): return vtile('s2', 'wide', d) if name == 'own' else vector_tiles.render('examples/' + name, 'wide', d)
+ts = [vexample(n, FD('wide', 2)) for n, _, _ in EX]; tw0, th0 = ts[0].size
 W = M * 2 + 2 * tw0 + G; H = 190 + 3 * (th0 + 110) + 60
 c = canvas(W, H, seed=67); header(c, M, 60, 'Any three daily habits', '')
 text(c, (M, 132), 'Choose your own activities: the penguin, the igloo, the streak and the history work the same', font('Medium', 26), SOFT)

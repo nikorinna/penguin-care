@@ -2,11 +2,21 @@
 
 ![Penguin Care, English interface](launch-kits/english/github/readme-banner-1600x680.png)
 
-A cozy, customizable pixel-art companion for your Android home screen. Pick any three daily activities, help your penguin catch fish, light up its igloo and keep track of your progress.
+A cozy, customizable pixel-art companion built with Claude's integrated Android home screen widget feature. Pick any three daily activities, help your penguin catch fish, light up its igloo and keep track of your progress.
 
-**[Download the widget kit](downloads/penguin-care-user-kit.zip) · [Installation and customization guide](GETTING-STARTED.md)**
+**[Get the source kit](downloads/penguin-care-user-kit.zip) · [Installation and customization guide](GETTING-STARTED.md)**
 
 Part of the **Little Creatures** collection. Runs in the Claude Android app's widget runtime. English and Spanish interfaces.
+
+## What you need to try it
+
+Penguin Care is made and runs inside the Claude app. It is not a standalone Android app or an APK.
+
+- An Android phone or tablet running **Android 12 or later**, with **Android System WebView 140 or later**.
+- The latest **Claude app** for Android, signed in to a Claude account.
+- An eligible paid Claude subscription with access to custom home screen widgets (currently in beta on Pro, Max and Ultra). A free account is not enough.
+
+This edition is Android-only; it has not been ported or tested on iOS. The source kit contains the files and instructions to create the widget in your own Claude account, not an installable app.
 
 ## Why I built Penguin Care
 
@@ -19,7 +29,7 @@ I developed Penguin Care with AI-assisted tools, including Claude and ChatGPT, c
 ## How I approached the problem
 
 - **Product design:** a daily routine should be easy to record, with one tap per activity and no extra app navigation.
-- **Visual experience:** original pixel-art characters turn progress into a four-stage fishing story.
+- **Visual experience:** AI-assisted concept art refined into a pixel-art sprite system turns progress into a four-stage fishing story.
 - **Engineering and quality:** a configurable, bilingual widget that preserves records and adapts to several screen sizes. See the [testing results](TESTING.md) and [design system](DESIGN.md).
 
 ## See Penguin Care in action
@@ -49,15 +59,15 @@ The previews use fictional demo data. [Spanish gallery](launch-kits/spanish-item
 - Choose any three daily activities.
 - Watch your penguin progress through four fishing stages.
 - Track your daily progress, streak and 15-day history.
-- Choose from different widget sizes, light and dark themes, and English or Spanish.
+- Four widget formats (Small, Wide, Tall and Large), with five responsive layouts, light and dark themes, and English or Spanish.
 
 ## Getting started
 
-1. [Download the widget kit](downloads/penguin-care-user-kit.zip).
+1. [Get the source kit](downloads/penguin-care-user-kit.zip).
 2. Extract the widget files and follow the [installation guide](GETTING-STARTED.md).
-3. Choose your activities and add the widget to your Android home screen.
+3. Create the widget in a new Claude conversation, choose your activities and add it to your Android home screen.
 
-Penguin Care requires the Claude Android app with widget support. It is a habit tracker, not a reminder or medical advice tool.
+Penguin Care requires the Claude Android app and an eligible paid subscription with custom widget access. It is a habit tracker, not a reminder or medical advice tool.
 
 ## For developers
 
@@ -65,6 +75,7 @@ Penguin Care requires the Claude Android app with widget support. It is a habit 
 - [Architecture](ARCHITECTURE.md) and [design documentation](DESIGN.md).
 - [Testing](TESTING.md) and [changelog](CHANGELOG.md).
 - [Artwork and development provenance](PROVENANCE.md).
+- [Future direction](FUTURE-DIRECTION.md), a standalone version is an idea to evaluate, not an implemented feature.
 
 ## Release and licensing
 

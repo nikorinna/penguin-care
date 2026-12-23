@@ -1,0 +1,4 @@
+#!/bin/bash
+# keep a copy of the sheet SVG the checker is about to rasterize (next to it), then rasterize it exactly as before
+f="${@: -1}"; mkdir -p "$(dirname "$f")/kept-svg" && cp "$f" "$(dirname "$f")/kept-svg/"
+exec /usr/bin/rsvg-convert "$@"

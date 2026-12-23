@@ -36,3 +36,7 @@ PNG files work in Canva. The MP4 files use H.264 at 30 fps with standard 4:2:0 c
 ## Name check
 
 Penguin Care was chosen after a preliminary search, subject to final trademark and app-name checks before public launch. The Little Creatures collection name should be checked the same way.
+
+## Platform requirements
+
+Currently available for Android through Claude's custom home screen widget feature. Requires an eligible paid Claude subscription. Not currently available for iOS. Penguin Care is created and runs inside the Claude app on Android; it is not a standalone app, and GitHub holds its source and setup guide rather than an installable download. Use this line wherever the kit's materials are published.

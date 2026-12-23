@@ -23,3 +23,11 @@ What each output is and how to use it: `launch-kits/english/README.md` and `laun
 ## Fonts
 
 `fonts/` holds Poppins Regular, Medium and Bold, unmodified, licensed under the SIL Open Font License 1.1 (`fonts/OFL.txt`, from the Poppins project's repository).
+
+## Vector renders for the GitHub images and galleries
+
+`promo/svg/` holds the widget runtime's own vector drawing of each render (`<lang>/<state>/sheet-1.svg` and `sheet-4.svg`, `examples/<name>/sheet-1.svg`). `promo/vector_tiles.py` rasterizes one widget from them at an exact density, once, with the sprite grid on pixel boundaries; `make_kit.py` uses it for `github/` and `gallery/`. To refresh `promo/svg/` after re-rendering, run the checker with the SVG keeper first on the PATH, then copy each folder's `kept-svg/` sheets:
+
+    PATH="$PWD/tools/keep-svg:$PATH" node <checker>/check.mjs build/renders/en/s2
+
+`tools/keep-svg/rsvg-convert` only copies the SVG the checker is about to rasterize, then calls the real `rsvg-convert` unchanged. Needs librsvg's `rsvg-convert` on the system.

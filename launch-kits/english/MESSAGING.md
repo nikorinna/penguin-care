@@ -30,6 +30,12 @@ Each demonstration item covers a different part of everyday self-care: drinking 
 
 On busy days, small but important routines can be easy to overlook. I created Penguin Care to make recording daily medication more intuitive and enjoyable. The idea evolved into a customizable tracker for any three daily activities that matter to you.
 
+## Platform requirements
+
+> Currently available for Android through Claude's custom home screen widget feature. Requires an eligible paid Claude subscription. Not currently available for iOS.
+
+Include the requirement near every call to action. People need Android 12 or later, Android System WebView 140 or later, the latest Claude app and an eligible paid Claude account with custom widget access (currently Pro, Max or Ultra). GitHub provides source files and a setup guide, not an installable app.
+
 ## What Penguin Care is, and isn't
 
 - **It is** a manual recording tool: you tap an activity when you've done it.
@@ -46,11 +52,14 @@ On busy days, small but important routines can be easy to overlook. I created Pe
 > It's a pixel-art home screen widget for three daily habits of your choice. Each one you tick moves a little penguin through its day, from sleeping to fishing to its catch of the day. Finish all three and the igloo lights up.
 >
 > It grew from a simple idea: make recording daily medication more intuitive and enjoyable on busy days. Now the three activities are yours to choose: Water, Meds and Move, or Read, Study and Write, or anything else you do every day. First in the Little Creatures collection.
+>
+> Requires the Claude Android app and an eligible paid subscription with custom widget access.
 
 **Instagram**
 
 > Three little habits ✔✔✔ … and the igloo lights up. 🐧✨
 > Penguin Care is a cozy pixel-art widget for any three daily habits you choose.
+> Requires the Claude Android app and an eligible paid subscription with custom widget access.
 > #pixelart #habittracker #androidwidget #cozy #littlecreatures
 
 **GitHub (repository description, under 350 characters)**
@@ -62,4 +71,5 @@ On busy days, small but important routines can be easy to overlook. I created Pe
 - "Reminds you", "alerts", "notifies": the widget has no reminders.
 - "Treatment", "dosage", "adherence management" or any medical claim.
 - Real medication names in examples. Use "Meds".
+- "Install from GitHub", "free standalone app" or "available on iPhone". Distinguish a downloadable source kit from an installable application.
 - "Unlimited", "as many habits as you like", "settings", "change from the home screen": the edition has exactly three activities, set in advance.
