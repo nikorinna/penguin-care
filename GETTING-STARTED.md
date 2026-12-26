@@ -225,10 +225,10 @@ Avoid signing out, reinstalling or clearing app data to troubleshoot, as these a
 | Rendering in every size, light and dark | The widget runtime's checker, on each ✓✓ example above |
 | Behaviour identical to stable v10.2 with the v10.2 activities | `source/tests/equivalence.test.js` |
 | Changing labels, descriptions, language and ids on existing records | `source/tests/custom.test.js` |
-| An independent Claude session can configure and check the widget from the public files alone | See TESTING.md § 6, Recreation test |
+| An independent Claude session can configure and check the widget from the public files alone | See [testing](TESTING.md#recreating-it-from-this-repository) |
 
 | Needs your own account or phone | |
 |---|---|
 | Repeating creation and installation on another user’s account | Creation and installation succeeded on an Android phone using a fresh conversation in the same account; another account has not been tested |
-| Midnight rollover on a real phone | Verified for stable v10.2 on one Android phone (TESTING.md § 4). Also confirmed for v10.3 RC1 on one Android phone with Read, Study and Write; not repeated for every configuration or size |
+| Midnight rollover on a real phone | Verified for stable v10.2 on one Android phone ([testing](TESTING.md#on-a-phone)). Also confirmed for v10.3 RC1 on one Android phone with Read, Study and Write; not repeated for every configuration or size |
 | Text rendering with your phone's own font and text size | The checks use Roboto at the standard text size; a much larger system text size can shrink labels to 11 sp |

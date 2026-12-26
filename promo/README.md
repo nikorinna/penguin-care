@@ -11,7 +11,7 @@ Regenerates `launch-kits/english` and `launch-kits/spanish-items` from this repo
 
 `promo/tiles/` already holds the v10.3 RC1 renders used for the kits, so step 3 works on its own: `bash tools/run_all_tests.sh --promo` runs it and compares every file with `launch-kits/` (images pixel for pixel, videos byte for byte, with the versions in `requirements.txt`). The demo day number 20809 is 22 December 2026; to render on another day, move the day numbers in `demo-states.json` by the same amount.
 
-What each output is and how to use it: `launch-kits/english/README.md` and `launch-kits/english/MESSAGING.md`.
+What each output is and how to use it: `launch-kits/english/README.md`.
 
 ## Export settings
 
