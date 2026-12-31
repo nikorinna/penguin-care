@@ -16,7 +16,7 @@ Penguin Care is made and runs inside the Claude app. It is not a standalone Andr
 
 These are requirements of the Claude app and can change. Checked on 26 December 2026 in [Claude's help page](https://support.claude.com/en/articles/18999073).
 
-This edition is Android-only; it has not been ported or tested on iOS. The source kit contains the files and instructions to create the widget in your own Claude account, not an installable app.
+This edition is Android-only and has not been tested on iOS. Claude can also create widgets from scratch for iPhone and iPad; see [Claude's iOS help page](https://support.claude.com/en/articles/18999074) for its requirements. The source kit contains the files and instructions to create the widget in your own Claude account, not an installable app.
 
 **[Get the source kit](downloads/penguin-care-user-kit.zip) · [Installation and customization guide](GETTING-STARTED.md)**
 

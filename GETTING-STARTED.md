@@ -33,7 +33,7 @@ For source-level testing in scenario 3, a computer with **Node.js 22** (and Pyth
 
 Penguin Care is not a standalone Android app. It cannot run without the Claude app and an eligible Claude account: there is no APK, no Google Play listing and no iOS edition.
 
-> Currently available for Android through Claude's custom home screen widget feature. Requires an eligible paid Claude subscription. Not currently available for iOS.
+> Currently available for Android through Claude's custom home screen widget feature. Requires an eligible paid Claude subscription. This edition has not been tested on iOS. For iPhone or iPad, you can ask Claude to create a widget from scratch; see [Claude's iOS help page](https://support.claude.com/en/articles/18999074).
 
 ---
 
