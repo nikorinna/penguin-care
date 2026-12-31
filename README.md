@@ -44,9 +44,7 @@ I worked on the concept, the product design, the visual story and the tests on m
 
 ## Find your favorite size
 
-<p align="center">
-  <img src="launch-kits/english/gallery/sizes.png" alt="Penguin Care in four widget sizes" width="400">
-</p>
+![Penguin Care in four widget sizes, each at a different point of the day: small, asleep, 0 of 3; wide, ready to fish, 1 of 3; tall, fishing, 2 of 3; large, catch of the day, all done.](assets/readme/sizes.png)
 
 ## Make it yours
 
