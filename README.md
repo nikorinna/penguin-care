@@ -1,6 +1,6 @@
 # Penguin Care
 
-![Penguin Care, English interface](launch-kits/english/github/readme-banner-1600x680.png)
+![Penguin Care, a tiny habit widget for Android made with Claude. A pixel-art penguin holds its fish in the snow beside a phone showing the widget.](assets/readme/banner.png)
 
 A cozy, customizable pixel-art companion built with Claude's integrated Android home screen widget feature. Pick any three daily activities, help your penguin catch fish, light up its igloo and keep track of your progress.
 
@@ -40,7 +40,7 @@ I worked on the concept, the product design, the visual story and the tests on m
   <img src="launch-kits/english/video/demo-square-600x600.gif" alt="Animated demonstration of the penguin's daily progress" width="400">
 </p>
 
-![Four daily progress states](launch-kits/english/gallery/daily-states.png)
+![Four penguin poses, from asleep with no activities done to holding a fish with all three done.](assets/readme/daily-states.png)
 
 ## Find your favorite size
 
@@ -48,13 +48,13 @@ I worked on the concept, the product design, the visual story and the tests on m
 
 ## Make it yours
 
-![Examples of customizable habits for study, creativity and self-care](launch-kits/english/gallery/customization.png)
+![Three widgets with different activities: Read, Study, Write; Draw, Paint, Craft; Walk, Yoga, Sleep.](assets/readme/customization.png)
 
 ## Light and dark mode
 
-![Penguin Care in dark mode](launch-kits/english/gallery/dark-mode.png)
+![The widget in dark mode on a phone, beside a lit igloo under a starry sky.](assets/readme/dark-mode.png)
 
-The previews use fictional demo data. [Spanish gallery](launch-kits/spanish-items/gallery/).
+The previews use fictional demo data. The phones, landscapes and activity icons are illustrations. [Spanish gallery](launch-kits/spanish-items/gallery/).
 
 ## Features
 
